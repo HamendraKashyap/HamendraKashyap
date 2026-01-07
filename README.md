@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm  Currently Working UX/UX devoloper and Designer (frontend developer)<br><br>currently leaning mern Stack<br>
+I'm  Currently Working UX/UX devoloper and Designer (frontend developer)<br><br>currently leaning MERN Stack<br>
 
 
 ## 🌐 Socials:
